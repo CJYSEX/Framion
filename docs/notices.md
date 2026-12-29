@@ -4,6 +4,8 @@
 
 **Framion（帧元）** 由 **CJYS Labs** 独立开发。项目反馈与文档纠错请使用 [GitHub Issues](https://github.com/CJYSEX/Framion/issues/new/choose)，请勿在公开问题中留下个人联系方式或隐私资料。
 
+**联系邮箱**：[cjysa@qq.com](mailto:cjysa@qq.com)（商业授权、版权及不适合公开提交的问题）。
+
 ## 仓库范围
 
 本仓库公开的是项目文档、界面预览与反馈表单，不包含 Framion 实现源码、游戏文件、驱动或 SDK 二进制文件。公测阶段保持闭源，Framion 的模组元数据标注为 **All Rights Reserved**。本页不是安装包的用户许可，也不授予第三方运行库的再分发权。正式发布时请查看该版本随附的条款与声明。

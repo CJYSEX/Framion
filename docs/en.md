@@ -21,6 +21,8 @@ After public release, CJYS Labs plans to allow inclusion in free, non-commercial
 
 ## Reporting a problem
 
+For private feedback, copyright questions or commercial licensing, contact CJYS Labs at [cjysa@qq.com](mailto:cjysa@qq.com).
+
 English reports are welcome in the Chinese forms. Include what you did, what happened, your build, GPU, backend and multiplier if known. **No log upload is required.** Diagnostic exports are local, not automatically sent. Public issues and attachments can be read by anyone. Never post raw logs, account details or server addresses. [Privacy and diagnostics (Chinese)](privacy.md)
 
 Framion stores preferences in the instance configuration directory and does not write NVIDIA global or application profiles. The mod is closed source during beta. [Credits and notices](notices.md)

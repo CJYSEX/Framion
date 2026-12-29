@@ -50,6 +50,8 @@
 
 ## 参与反馈
 
+如需私下反馈或咨询商业授权，请联系 CJYS Labs：[cjysa@qq.com](mailto:cjysa@qq.com)。
+
 [报告崩溃或画面问题](https://github.com/CJYSEX/Framion/issues/new?template=01-bug.yml) · [反馈卡顿或延迟](https://github.com/CJYSEX/Framion/issues/new?template=02-performance.yml) · [提出建议](https://github.com/CJYSEX/Framion/issues/new?template=03-idea.yml)
 
 可以直接用中文。说明**当时做了什么、看到了什么、用了什么配置**就能开始排查。无需先录日志。GitHub Issues 对所有人可见，请勿直接上传游戏目录、完整日志或含个人信息的截图。[诊断包里有什么？](docs/privacy.md)
