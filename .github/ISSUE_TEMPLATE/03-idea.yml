@@ -1,0 +1,20 @@
+name: 功能建议与文档纠错 · Feedback
+description: 希望支持的场景、菜单体验、翻译或文档改进
+title: "[建议] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: 请先查看[已有建议](https://github.com/CJYSEX/Framion/issues)。这里是公开页面，不需要日志或私人联系方式。
+  - type: textarea
+    id: need
+    attributes:
+      label: 哪个场景需要改进？ / What would you improve?
+      placeholder: 如果是菜单或文档问题，请附所在页面、选项名称或原句。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 期望的体验 / Expected outcome
+      description: 可以说明希望怎样操作，或建议用什么说法更容易理解。

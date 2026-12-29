@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安装与兼容性
+    url: https://github.com/CJYSEX/Framion/blob/main/docs/start.md
+    about: 核对游戏版本、显卡要求和可选渲染模组。
+  - name: 启动失败或画面异常
+    url: https://github.com/CJYSEX/Framion/blob/main/docs/help.md
+    about: 查看安全模式、恢复方法和常见问题。

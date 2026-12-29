@@ -1,0 +1,45 @@
+name: 故障与兼容性 · Bug report
+description: 启动崩溃、黑屏、闪烁、界面重影、窗口切换或模组冲突
+title: "[故障] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        中文或 English 都可以。**不用上传日志。** 这里是公开页面，请不要贴完整日志、账号、服务器地址或未检查的附件。
+        进不去游戏时无需反复触发崩溃，可先看[安全模式与恢复](https://github.com/CJYSEX/Framion/blob/main/docs/help.md)。
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 发生了什么？ / What happened?
+      description: 从哪一步开始异常？预期和实际画面有什么区别？
+      placeholder: 例如：首次进世界时停在加载地形，但能听到游戏声音。切出再切回会恢复。
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 模组版本和显卡 / Build and GPU
+      placeholder: Framion 版本、显卡型号；不知道可填「不清楚」
+    validations:
+      required: true
+  - type: dropdown
+    id: backend
+    attributes:
+      label: 出问题时使用的后端 / Backend
+      options:
+        - NGX
+        - Streamline
+        - 切换过程中
+        - 帧生成已关闭
+        - 尚未进入游戏或不清楚
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤与频率 / Steps and frequency
+      description: 如果可以安全复现，请写下操作顺序、倍率、窗口模式及是否每次都发生。
+  - type: textarea
+    id: setup
+    attributes:
+      label: 其他环境信息 / Optional details
+      description: Windows、驱动、MC、NeoForge、整合包、Sodium、Iris、光影包的名称和版本，知道多少填多少。

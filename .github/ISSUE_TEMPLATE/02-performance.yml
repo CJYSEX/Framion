@@ -1,0 +1,34 @@
+name: 帧率、卡顿与延迟 · Performance
+description: 原始帧下降、低帧异常、周期性卡顿或操作不跟手
+title: "[性能] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **文字反馈即可。** 不用为了填表而重新跑测试。请分清游戏原始帧和插帧后的输出帧。
+        Issues 公开可见，请勿粘贴原始日志。需要记录时先看[诊断和隐私说明](https://github.com/CJYSEX/Framion/blob/main/docs/privacy.md)。
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 什么场景下感觉不对？ / Symptom and scene
+      placeholder: 例如：原地站着正常，转动视角时每隔两秒停顿一次。切回主菜单后消失。
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: 版本、显卡和设置 / Build, GPU and settings
+      placeholder: Framion 版本、显卡、后端、倍率；不清楚可跳过具体数值
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: 同场景对照 / Optional comparison
+      description: 如已测过，可填写帧生成关闭、NGX、Streamline 下的原始帧、输出帧、低帧与手感，以及使用的计数器。
+  - type: textarea
+    id: conditions
+    attributes:
+      label: 环境和触发条件 / Optional context
+      description: 分辨率、刷新率、光影、驱动、整合包、窗口模式、预渲染设置及其他插帧工具。如有采集，问题出现在第几秒？
