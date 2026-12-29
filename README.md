@@ -50,6 +50,8 @@
 
 ## 参与反馈
 
+**官方 QQ 交流群：`1138214611`**。在 QQ 中搜索群号即可申请加入，欢迎用中文交流设置、反馈问题或分享公测体验。
+
 如需私下反馈或咨询商业授权，请联系 CJYS Labs：[cjysa@qq.com](mailto:cjysa@qq.com)。
 
 [报告崩溃或画面问题](https://github.com/CJYSEX/Framion/issues/new?template=01-bug.yml) · [反馈卡顿或延迟](https://github.com/CJYSEX/Framion/issues/new?template=02-performance.yml) · [提出建议](https://github.com/CJYSEX/Framion/issues/new?template=03-idea.yml)

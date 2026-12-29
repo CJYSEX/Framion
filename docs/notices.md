@@ -4,6 +4,8 @@
 
 **Framion（帧元）** 由 **CJYS Labs** 独立开发。项目反馈与文档纠错请使用 [GitHub Issues](https://github.com/CJYSEX/Framion/issues/new/choose)，请勿在公开问题中留下个人联系方式或隐私资料。
 
+**官方 QQ 交流群**：`1138214611`（中文交流与公测反馈）。
+
 **联系邮箱**：[cjysa@qq.com](mailto:cjysa@qq.com)（商业授权、版权及不适合公开提交的问题）。
 
 ## 仓库范围
