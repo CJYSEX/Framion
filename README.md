@@ -8,7 +8,7 @@
   <a href="docs/start.md">安装与兼容性</a>　·　<a href="docs/help.md">遇到问题</a>　·　<a href="https://github.com/CJYSEX/Framion/issues/new/choose">中文反馈</a>　·　<a href="docs/privacy.md">隐私说明</a>　·　<a href="docs/en.md">English</a>
 </p>
 
-> **公测准备中，暂无公开安装包。** 当前文档对应开发版 `0.8.0-beta.25`。公开版本将列在 [Releases](https://github.com/CJYSEX/Framion/releases)。本仓库的 **Code → Download ZIP** 只包含项目资料，不能放进 `mods`。
+> **首个公测版 Framion 0.9.0 Beta 1（`0.9.0-beta.1`）正在准备中，暂无公开安装包。** 当前文档对应开发版 `0.8.0-beta.25`。公开版本将列在 [Releases](https://github.com/CJYSEX/Framion/releases)。本仓库的 **Code → Download ZIP** 只包含项目资料，不能放进 `mods`。
 
 在大型整合包里转动视角时，即使显卡还有余量，游戏也可能来不及渲染下一帧。Framion 让 Minecraft 继续用 OpenGL 绘制世界，再通过 Direct3D 12 呈现画面，在相邻的游戏帧之间加入 NVIDIA DLSS 生成的中间帧。
 
@@ -43,6 +43,10 @@
 | 无边框窗口、DX12 直通 | **显示与 HDR**。自动 HDR 由 Windows 管理。 |
 
 帧生成设置保存在当前实例的 `config/framion/`。Framion 不写入 NVIDIA 全局或应用配置。不同整合包即使共用 Java，只要配置目录独立，模型选择就相互独立。
+
+## 整合包收录
+
+公测版发布后，计划允许**免费、非商业整合包**收录 Framion；**商业用途需另行取得 CJYS Labs 授权**。当前内测包不开放转载。[查看适用范围与第三方组件说明](docs/notices.md)
 
 ## 参与反馈
 

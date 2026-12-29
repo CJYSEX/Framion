@@ -4,7 +4,7 @@
 
 Framion is a client-side frame generation mod for Minecraft Java Edition, developed by **CJYS Labs**. Minecraft still renders the world with OpenGL. Framion presents through Direct3D 12 and uses NVIDIA DLSS Frame Generation to insert intermediate frames. It does not provide DLSS Super Resolution or speed up server ticks.
 
-> **Preparing for public beta. No public mod download yet.** This repository contains documentation and feedback forms, not the mod source or binaries. GitHub’s “Download ZIP” is not an installable mod. These notes describe development build `0.8.0-beta.25`.
+> **First public beta planned: Framion 0.9.0 Beta 1 (`0.9.0-beta.1`). No public mod download yet.** This repository contains documentation and feedback forms, not the mod source or binaries. GitHub’s “Download ZIP” is not an installable mod. These notes describe development build `0.8.0-beta.25`.
 
 ## Requirements and first run
 
@@ -14,6 +14,10 @@ Framion is a client-side frame generation mod for Minecraft Java Edition, develo
 - Compare game FPS with backend-reported output FPS while moving in the world. Output can include repeated frames and is not a measurement of monitor refresh or input latency. NGX presets do not carry over to Streamline.
 
 If the game cannot reach the menu, temporarily add `-Dframion.safeMode=true` to the instance’s JVM arguments. Remove it before retrying normal startup. You can also remove the mod JAR with the game closed.
+
+## Modpack policy
+
+After public release, CJYS Labs plans to allow inclusion in free, non-commercial modpacks. Commercial use requires separate prior permission from CJYS Labs, even if the pack is free to download. This plan does not authorize redistribution of test builds or grant rights to third-party runtimes. Check the specific release notes and bundled terms before distributing a JAR.
 
 ## Reporting a problem
 
